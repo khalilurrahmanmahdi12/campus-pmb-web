@@ -397,7 +397,7 @@ campus-pmb-web/
 
 🔗 **GitHub**: [github.com/khalilurrahmanmahdi12](https://github.com/khalilurrahmanmahdi12)
 
-💼 **Portofolio**: [https://khalildev.web.id/](https://khalildev.web.id/)
+💼 **Portofolio**: https://www.khalilportofolio.web.id/
 
 📁 **Project Repository**: [campus-pmb-web](https://github.com/khalilurrahmanmahdi12/campus-pmb-web)
 
