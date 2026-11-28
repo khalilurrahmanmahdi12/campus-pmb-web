@@ -14,7 +14,7 @@ Aplikasi ini menyediakan sistem **Penerimaan Mahasiswa Baru (PMB) end-to-end** d
 
 📁 **Repository**: [https://github.com/khalilurrahmanmahdi12/campus-pmb-web](https://github.com/khalilurrahmanmahdi12/campus-pmb-web)
 
-💼 **Portofolio**: [https://khalildev.web.id/](https://khalildev.web.id/)
+💼 **Portofolio**: https://www.khalilportofolio.web.id/
 
 ---
 
